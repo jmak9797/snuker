@@ -507,5 +507,81 @@
         "player": "Scott Donaldson"
       }
     ]
+  },
+  "UK26R16": {
+    "x_players": 16,
+    "first_to_by_round": [
+      6,
+      6,
+      6,
+      10
+    ],
+    "qualifier_first_to": null,
+    "slots": [
+      {
+        "mode": "confirmed",
+        "player": "Mark Selby"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Chang Bingyu"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Mark Williams"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Kyren Wilson"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Judd Trump"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Joe O'Connor"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Ronnie O'Sullivan"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Neil Robertson"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Zhao Xintong"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Zhang Anda"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Mark Allen"
+      },
+      {
+        "mode": "confirmed",
+        "player": "John Higgins"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Shaun Murphy"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Barry Hawkins"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Ding Junhui"
+      },
+      {
+        "mode": "confirmed",
+        "player": "Wu Yize"
+      }
+    ]
   }
 }
